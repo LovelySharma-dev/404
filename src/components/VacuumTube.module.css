@@ -1,0 +1,78 @@
+.tubeMount {
+  width: 54px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.glassDome {
+  position: relative;
+  width: 40px;
+  height: 82px;
+  border-radius: 20px 20px 6px 6px;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.09) 0%,
+    rgba(22, 16, 14, 0.72) 38%,
+    rgba(14, 10, 9, 0.85) 75%,
+    rgba(255, 255, 255, 0.14) 100%
+  );
+  border: 1px solid rgba(237, 227, 207, 0.24);
+  box-shadow:
+    inset 0 4px 10px rgba(0, 0, 0, 0.8),
+    0 0 24px rgba(235, 157, 75, 0.16);
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+}
+
+.filamentGlow {
+  position: absolute;
+  inset: 14px 6px 10px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffb457 0%, #e04f37 52%, transparent 80%);
+  filter: blur(5px);
+  transition: opacity 220ms ease;
+}
+
+.filamentHot {
+  filter: blur(4px) brightness(1.25);
+}
+
+.micaPlate {
+  width: 22px;
+  height: 46px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, #3f3834, #221d1b);
+  border-top: 2px solid #8a7e72;
+  border-bottom: 2px solid #8a7e72;
+  opacity: 0.85;
+}
+
+.coil {
+  position: absolute;
+  width: 10px;
+  height: 22px;
+  border-radius: 4px;
+  background: radial-gradient(circle, #fff0c2 0%, #ff7a33 65%, transparent 100%);
+  box-shadow: 0 0 12px #ff8533;
+}
+
+.glassSpecular {
+  position: absolute;
+  top: 8px;
+  left: 6px;
+  width: 5px;
+  height: 58px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.42), transparent);
+}
+
+.steelCollar {
+  width: 46px;
+  height: 16px;
+  border-radius: 2px 2px 4px 4px;
+  background: linear-gradient(90deg, #2a2726, #665f5b 45%, #23201f 100%);
+  border: 1px solid #090808;
+}

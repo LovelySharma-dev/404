@@ -1,0 +1,145 @@
+.parchment {
+  position: relative;
+  padding: 1.5rem 1.35rem 1.4rem;
+  color: var(--parchment-ink);
+  background:
+    radial-gradient(circle at 20% 15%, rgba(255, 248, 231, 0.45), transparent 55%),
+    radial-gradient(circle at 85% 90%, rgba(72, 52, 34, 0.32), transparent 55%),
+    linear-gradient(170deg, #dfd4bd 0%, #cfc1a5 62%, #b9a787 100%);
+  border: 1px solid #7d6d56;
+  border-radius: 2px;
+  box-shadow:
+    0 22px 48px rgba(0, 0, 0, 0.85),
+    inset 0 0 28px rgba(62, 44, 24, 0.34);
+  transform: rotate(1.1deg);
+}
+
+.brassPin {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  width: 14px;
+  height: 14px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 32%, #f0d08a 0%, #9b7334 65%, #3d2c12 100%);
+  box-shadow:
+    0 4px 8px rgba(0, 0, 0, 0.65),
+    inset 0 1px 1px rgba(255, 255, 255, 0.4);
+}
+
+.paperHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding-bottom: 0.55rem;
+  margin-bottom: 0.85rem;
+  border-bottom: 1px dashed rgba(30, 24, 19, 0.35);
+}
+
+.logTitle {
+  font-family: var(--font-display), Georgia, serif;
+  font-size: 1.18rem;
+  color: #1c1611;
+}
+
+.stamp {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  color: #8f1d16;
+  border: 1px solid rgba(143, 29, 22, 0.6);
+  padding: 0.12rem 0.4rem;
+  font-weight: 600;
+}
+
+.entries {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.entry {
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid rgba(30, 24, 19, 0.14);
+}
+
+.entry:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.memoryEntry {
+  border-left: 3px solid #6b4a26;
+  padding-left: 0.65rem;
+}
+
+.operatorEntry {
+  border-left: 3px solid #8f1d16;
+  padding-left: 0.65rem;
+}
+
+.meta {
+  display: block;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  color: #4f4032;
+  margin-bottom: 0.2rem;
+}
+
+.operatorEntry .meta {
+  color: #8f1d16;
+  font-weight: 600;
+}
+
+.prose {
+  margin: 0;
+  font-family: var(--font-serif), var(--font-devanagari), Georgia, serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #1b1510;
+}
+
+.signature {
+  margin: 0.5rem 0 0;
+  text-align: right;
+  font-family: var(--font-display), Georgia, serif;
+  font-style: italic;
+  font-size: 0.98rem;
+  color: #1b1510;
+}
+
+.signature span {
+  border-bottom: 2px solid #8f1d16;
+  padding-bottom: 2px;
+}
+
+.fadedNote {
+  padding: 1.25rem 0.25rem;
+  text-align: center;
+}
+
+.drift {
+  margin: 0 0 0.45rem;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.78rem;
+  color: #4f4032;
+}
+
+.fadedLine {
+  margin: 0;
+  font-family: var(--font-serif), var(--font-devanagari), Georgia, serif;
+  font-style: italic;
+  color: #362c22;
+}
+
+@media (max-width: 900px) {
+  .parchment {
+    transform: none;
+  }
+}

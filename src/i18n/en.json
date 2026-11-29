@@ -1,0 +1,18 @@
+{
+  "langLabel": "English",
+  "bindHome": "Return to Live Signal → Home",
+  "plain404": "No broadcast exists at this address. The station went silent at this frequency.",
+  "lockBtn": "Lock to Worn Mark",
+  "resetBtn": "Clear / Detune",
+  "tuneHint": "Drag the dial or use Arrow keys to tune onto the worn mark ({freq} MHz).",
+  "lockedBanner": "CARRIER LOCKED · {freq} MHz — RECOVERING FINAL TAPE",
+  "audioMuted": "Audio: Silent (Power On)",
+  "audioActive": "Audio: Receiver On (Mute)",
+  "relayHeading": "Patch-Bay Relays (Working Routes Up-Band)",
+  "fuzzyPrefix": "Nearby live carrier detected at",
+  "visit2Echo": "AUX LOG (VISIT 2): Receiver retained echo from \"{prev}\" on guard channel.",
+  "visit3Operator": "SHIFT LOG (VISIT 3): Night operator badge matched to you. Carrier stays open.",
+  "visit3Hidden": "HIDDEN CHANNEL: Unlogged relay tone active beneath 58 Hz hum.",
+  "secretEntry": "CALIBRATION OVERRIDE: HTTP header X-Last-Transmission verified on dead carrier.",
+  "hiddenTabTitle": "carrier still open — 404"
+}

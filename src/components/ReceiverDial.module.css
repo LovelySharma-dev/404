@@ -1,0 +1,197 @@
+.dialWell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.dialTopMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-family: var(--font-mono), monospace;
+  padding: 0 2px;
+}
+
+.scaleLegend {
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  color: var(--bone-muted);
+}
+
+.freqReadout {
+  font-size: 0.85rem;
+  color: var(--bone-muted);
+}
+
+.freqReadout strong {
+  font-size: 1.3rem;
+  color: var(--bone);
+  letter-spacing: 0.03em;
+}
+
+.glassWindow {
+  position: relative;
+  height: 108px;
+  border-radius: 5px;
+  background:
+    radial-gradient(ellipse at 50% 60%, var(--dial-glow, rgba(226, 164, 75, 0.2)), transparent 78%),
+    linear-gradient(180deg, #050507 0%, #0b0c10 55%, #070709 100%);
+  border: 1px solid #040405;
+  box-shadow:
+    inset 0 10px 26px rgba(0, 0, 0, 0.95),
+    inset 0 -3px 8px rgba(0, 0, 0, 0.9),
+    0 1px 0 rgba(237, 230, 214, 0.09);
+  overflow: hidden;
+  cursor: ew-resize;
+  touch-action: none;
+  user-select: none;
+}
+
+.bulbLeft,
+.bulbRight {
+  position: absolute;
+  top: 50%;
+  width: 90px;
+  height: 90px;
+  transform: translateY(-50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(232, 184, 109, 0.19) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.bulbLeft {
+  left: -28px;
+}
+
+.bulbRight {
+  right: -28px;
+}
+
+.guideRail {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 15px;
+  height: 1px;
+  background: rgba(237, 230, 214, 0.14);
+  pointer-events: none;
+}
+
+.scaleGrid {
+  position: absolute;
+  inset: 0 22px;
+  pointer-events: none;
+}
+
+/* Worn-smooth finger/emulsion smudge at the dead frequency */
+.wornPatch {
+  position: absolute;
+  top: 54%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(237, 230, 214, 0.17) 0%,
+    rgba(232, 184, 109, 0.07) 42%,
+    transparent 74%
+  );
+  filter: blur(2.5px);
+}
+
+.wornScuff {
+  position: absolute;
+  top: 22px;
+  bottom: 24px;
+  width: 2px;
+  transform: translateX(-50%);
+  background: linear-gradient(
+    180deg,
+    rgba(239, 91, 79, 0.15) 0%,
+    rgba(237, 230, 214, 0.65) 48%,
+    rgba(239, 91, 79, 0.2) 100%
+  );
+}
+
+.majorTick {
+  position: absolute;
+  top: 24px;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.tickLine {
+  width: 1.5px;
+  height: 24px;
+  background-color: rgba(237, 230, 214, 0.82);
+}
+
+.tickLabel {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.72rem;
+  color: var(--bone);
+  letter-spacing: 0.05em;
+}
+
+.minorTick {
+  position: absolute;
+  top: 32px;
+  width: 1px;
+  height: 13px;
+  background-color: rgba(237, 230, 214, 0.28);
+  transform: translateX(-50%);
+}
+
+.needle {
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  width: 2px;
+  transform: translateX(-50%);
+  background: linear-gradient(180deg, #ff6355 0%, #ef5b4f 65%, #9c251d 100%);
+  box-shadow: 0 0 10px rgba(239, 91, 79, 0.65);
+  z-index: 4;
+}
+
+.needleLocked {
+  background: #ff695c;
+  box-shadow:
+    0 0 16px rgba(255, 105, 92, 0.95),
+    0 0 32px rgba(239, 91, 79, 0.55);
+}
+
+.carriage {
+  position: absolute;
+  top: 3px;
+  left: 50%;
+  width: 10px;
+  height: 14px;
+  transform: translateX(-50%);
+  border-radius: 1.5px;
+  background: linear-gradient(180deg, #b8b2a5 0%, #585a62 60%, #26272c 100%);
+  border: 1px solid #09090b;
+}
+
+.glassGlare {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    114deg,
+    rgba(255, 255, 255, 0.075) 0%,
+    rgba(255, 255, 255, 0.02) 32%,
+    transparent 44%
+  );
+  pointer-events: none;
+  z-index: 5;
+}
+
+@media (max-width: 520px) {
+  .scaleGrid {
+    inset: 0 12px;
+  }
+  .tickLabel {
+    font-size: 0.62rem;
+  }
+}

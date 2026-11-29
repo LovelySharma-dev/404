@@ -1,0 +1,18 @@
+{
+  "langLabel": "Español",
+  "bindHome": "Volver a Señal Viva → Inicio",
+  "plain404": "No existe transmisión en esta dirección. La emisora quedó en silencio en esta frecuencia.",
+  "lockBtn": "Fijar en Marca Gastada",
+  "resetBtn": "Reiniciar Dial",
+  "tuneHint": "Arrastra el dial o usa las flechas hasta la marca gastada ({freq} MHz).",
+  "lockedBanner": "PORTADORA FIJADA · {freq} MHz — RECUPERANDO CINTA FINAL",
+  "audioMuted": "Audio: Silencio (Encender)",
+  "audioActive": "Audio: Encendido (Silenciar)",
+  "relayHeading": "Panel de Enlaces (Rutas Activas)",
+  "fuzzyPrefix": "Portadora cercana activa detectada en",
+  "visit2Echo": "REGISTRO AUX (VISITA 2): El receptor conservó el eco de \"{prev}\".",
+  "visit3Operator": "TURNO NOCTURNO (VISITA 3): El operador eres tú. La portadora sigue abierta.",
+  "visit3Hidden": "CANAL OCULTO: Tono sin registrar activo bajo el zumbido de 58 Hz.",
+  "secretEntry": "AJUSTE SECRETO: Cabecera HTTP X-Last-Transmission verificada.",
+  "hiddenTabTitle": "portadora aún abierta — 404"
+}

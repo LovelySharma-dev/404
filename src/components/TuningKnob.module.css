@@ -1,0 +1,156 @@
+.controlCluster {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.15rem;
+  flex-wrap: wrap;
+}
+
+.flywheelWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.knobWell {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  padding: 6px;
+  background: radial-gradient(circle, #060608 62%, #18191e 100%);
+  box-shadow:
+    inset 0 6px 14px rgba(0, 0, 0, 0.95),
+    0 1px 0 rgba(237, 230, 214, 0.08);
+  cursor: grab;
+  touch-action: none;
+  display: grid;
+  place-items: center;
+}
+
+.knobWell:active {
+  cursor: grabbing;
+}
+
+.knobOuter {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  padding: 7px;
+  background:
+    repeating-conic-gradient(
+      from 0deg,
+      rgba(255, 255, 255, 0.12) 0deg 3deg,
+      rgba(0, 0, 0, 0.45) 3deg 6deg
+    ),
+    conic-gradient(
+      from 140deg,
+      #343740 0deg,
+      #7c808b 50deg,
+      #22242a 130deg,
+      #595d68 215deg,
+      #1f2026 290deg,
+      #454954 360deg
+    );
+  box-shadow:
+    0 12px 24px rgba(0, 0, 0, 0.88),
+    inset 0 1px 1px rgba(255, 255, 255, 0.35);
+  display: grid;
+  place-items: center;
+}
+
+.knobFace {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 28%, #3c3e47 0%, #1a1b20 68%, #101114 100%);
+  border: 1px solid rgba(237, 230, 214, 0.22);
+  box-shadow:
+    inset 0 2px 6px rgba(0, 0, 0, 0.8),
+    0 1px 2px rgba(0, 0, 0, 0.9);
+  position: relative;
+  transition: transform 80ms ease-out;
+}
+
+.dimple {
+  position: absolute;
+  top: 15px;
+  left: 50%;
+  width: 18px;
+  height: 18px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: radial-gradient(circle at 60% 65%, #2f3138 0%, #0d0e11 80%);
+  box-shadow:
+    inset 0 2px 4px rgba(0, 0, 0, 0.95),
+    0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.indexMark {
+  position: absolute;
+  top: 4px;
+  left: 50%;
+  width: 2px;
+  height: 8px;
+  transform: translateX(-50%);
+  background-color: var(--bone);
+}
+
+.flywheelLabel {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.14em;
+  color: var(--bone-muted);
+}
+
+.switchBank {
+  flex: 1 1 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.fineRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.45rem;
+}
+
+.metalKey {
+  min-height: 44px;
+  padding: 0.4rem 0.75rem;
+  border-radius: 3px;
+  background: linear-gradient(180deg, #272830 0%, #191a20 100%);
+  color: var(--bone);
+  border: 1px solid #09090b;
+  box-shadow:
+    inset 0 1px 0 rgba(237, 230, 214, 0.14),
+    0 3px 8px rgba(0, 0, 0, 0.65);
+  font-family: var(--font-mono), monospace;
+  font-size: 0.76rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.metalKey:hover:not(:disabled) {
+  background: linear-gradient(180deg, #32343e 0%, #202229 100%);
+}
+
+.lockKey {
+  background: linear-gradient(180deg, #9d231c 0%, #6e1510 100%);
+  color: #fff8e7;
+  font-weight: 600;
+}
+
+.lockKey:hover:not(:disabled) {
+  background: linear-gradient(180deg, #b5241c 0%, #7d1812 100%);
+}
+
+.lockKeyDone,
+.metalKey:disabled {
+  background: #181314;
+  color: var(--bone-muted);
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.85);
+  cursor: default;
+}
